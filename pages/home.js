@@ -6,10 +6,13 @@ module.exports = (c) => {
 
   const body = `
   <!-- HERO -->
-  <section style="position:relative;min-height:92vh;box-sizing:border-box;padding-top:130px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden">
+  <section style="position:relative;min-height:92vh;min-height:92svh;box-sizing:border-box;padding-top:130px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden">
     ${h.heroImage && h.heroImage.src
-      ? `<img src="${esc(h.heroImage.src)}" alt="${esc(h.heroImage.alt || '')}" fetchpriority="high" decoding="async"
-          style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:${esc(h.heroImage.position || 'center')}">`
+      ? `<picture>
+          ${h.heroImage.srcMobile ? `<source media="(max-width:700px)" srcset="${esc(h.heroImage.srcMobile)}">` : ''}
+          <img src="${esc(h.heroImage.src)}" alt="${esc(h.heroImage.alt || '')}" fetchpriority="high" decoding="async"
+            style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:${esc(h.heroImage.position || 'center')}">
+        </picture>`
       : `<div style="position:absolute;inset:0;background:repeating-linear-gradient(115deg,#101312 0 22px,#0C0E0E 22px 44px)"></div>
          <span class="ph-cap" style="position:absolute;top:40px;left:32px;max-width:260px;line-height:1.5">${esc(h.heroImage)}</span>`}
     <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,11,0.35) 0%,rgba(10,11,11,0.75) 60%,#0A0B0B 100%)"></div>
@@ -26,7 +29,7 @@ module.exports = (c) => {
           <a href="${ROUTES.register}" class="cta" style="font-size:15px;padding:18px 36px">Register Now</a>
           <a href="#trailer" class="cta-outline" style="font-size:15px;padding:18px 36px">▸ Watch Trailer</a>
         </div>
-        <div style="display:flex;gap:2px" data-countdown="${esc(c.event.raceStart)}" aria-label="Countdown to race day">
+        <div class="countdown" style="display:flex;gap:2px;flex-wrap:wrap" data-countdown="${esc(c.event.raceStart)}" aria-label="Countdown to race day">
           ${[['days', 'Days'], ['hours', 'Hours'], ['min', 'Min'], ['sec', 'Sec']].map(([k, label]) => `
           <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);padding:14px 20px;min-width:78px;text-align:center">
             <div data-cd="${k}" style="font-family:'Anton',sans-serif;font-size:36px;line-height:1;color:#EDEFEE">--</div>
@@ -110,11 +113,11 @@ module.exports = (c) => {
       </a>`).join('')}
     </div>
     <div style="display:flex;gap:24px;margin-top:32px;flex-wrap:wrap">
-      <div style="flex:1;min-width:320px;border:1px solid rgba(255,255,255,0.1);padding:28px 32px;display:flex;justify-content:space-between;align-items:center;gap:20px">
+      <div style="flex:1;min-width:min(320px,100%);border:1px solid rgba(255,255,255,0.1);padding:28px 32px;display:flex;justify-content:space-between;align-items:center;gap:20px">
         <div><div style="font-family:'Anton',sans-serif;font-size:22px;text-transform:uppercase">Mass Participation</div><div style="font-size:13px;color:#7A807E;margin-top:6px">Open to everyone. Finish strong, earn the medal.</div></div>
         <span style="font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#062421;background:#EDEFEE;padding:8px 14px;white-space:nowrap">Open</span>
       </div>
-      <div style="flex:1;min-width:320px;border:1px solid rgba(43,217,203,0.4);padding:28px 32px;display:flex;justify-content:space-between;align-items:center;gap:20px">
+      <div style="flex:1;min-width:min(320px,100%);border:1px solid rgba(43,217,203,0.4);padding:28px 32px;display:flex;justify-content:space-between;align-items:center;gap:20px">
         <div><div style="font-family:'Anton',sans-serif;font-size:22px;text-transform:uppercase;color:#2BD9CB">Elite</div><div style="font-size:13px;color:#7A807E;margin-top:6px">Heavier loads, faster heats, cash prize podium.</div></div>
         <span style="font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#062421;background:#2BD9CB;padding:8px 14px;white-space:nowrap">$ Prizes</span>
       </div>
@@ -144,7 +147,7 @@ module.exports = (c) => {
     <p style="margin:0 0 56px;font-size:16px;line-height:1.8;color:#C9CECC;max-width:720px;text-wrap:pretty">${esc(h.disciplinesLead)}</p>
     <div style="display:flex;flex-direction:column">
       ${h.disciplines.map((st) => `
-      <div class="hov-row" style="display:grid;grid-template-columns:120px 1fr 1fr;gap:32px;align-items:center;padding:32px 0;border-top:1px solid rgba(255,255,255,0.1)">
+      <div class="hov-row fmt-row" style="display:grid;grid-template-columns:120px 1fr 1fr;gap:32px;align-items:center;padding:32px 0;border-top:1px solid rgba(255,255,255,0.1)">
         <span style="font-family:'Anton',sans-serif;font-size:44px;color:${esc(st.numColor)};line-height:1">${esc(st.num)}</span>
         <div>
           <div style="font-family:'Anton',sans-serif;font-size:clamp(24px,2.4vw,36px);text-transform:uppercase;line-height:1.05">${esc(st.name)}</div>

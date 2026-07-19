@@ -4,7 +4,7 @@ const { esc, ph, page, ROUTES } = require('../lib/shell');
 module.exports = (c) => {
   const v = c.village;
   const body = `
-  <section style="position:relative;min-height:60vh;display:flex;align-items:flex-end;overflow:hidden;box-sizing:border-box;padding:140px 0 64px">
+  <section style="position:relative;min-height:60vh;min-height:60svh;display:flex;align-items:flex-end;overflow:hidden;box-sizing:border-box;padding:140px 0 64px">
     <div style="position:absolute;inset:0;background:repeating-linear-gradient(115deg,#101312 0 22px,#0C0E0E 22px 44px)"></div>
     <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,11,0.4),#0A0B0B)"></div>
     <span class="ph-cap" style="position:absolute;top:96px;left:32px">${esc(v.hero)}</span>

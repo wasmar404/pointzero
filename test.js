@@ -105,6 +105,58 @@ check('the event facts on the page match content.json', async () => {
   assert.ok(about.includes(c.event.venue), 'venue missing from about');
 });
 
+check('every multi-column grid can collapse on mobile', async () => {
+  // Inline styles outrank the stylesheet, so a hard-coded multi-column grid
+  // will never respond to a media query unless the element also carries a
+  // class the responsive rules target.
+  const RESPONSIVE = ['split', 'split-r', 'stack-sm', 'zone', 'fmt-row', 'time-row',
+    'gallery-grid', 'detail-modal', 'countdown', 'g2', 'g3', 'g4', 'g6'];
+  const offenders = [];
+
+  for (const route of Object.keys(PAGES)) {
+    const html = (await req('GET', route)).text;
+    for (const tag of html.match(/<[a-z]+[^>]*grid-template-columns:[^>]*>/g) || []) {
+      const cols = /grid-template-columns:\s*([^;"]+)/.exec(tag)[1].trim();
+      // auto-fit/minmax reflows on its own; a single column is already stacked.
+      if (cols.includes('auto-fit') || cols.includes('auto-fill') || cols === '1fr') continue;
+      const cls = (/class="([^"]*)"/.exec(tag) || [, ''])[1].split(/\s+/);
+      if (!cls.some((c) => RESPONSIVE.includes(c))) {
+        offenders.push(`${route}: "${cols}" on class="${cls.join(' ')}"`);
+      }
+    }
+  }
+  assert.strictEqual(offenders.length, 0,
+    'grids that cannot collapse on mobile:\n       ' + offenders.join('\n       '));
+});
+
+check('nothing forces the page wider than a 320px phone', async () => {
+  // body has overflow-x:hidden, which hides horizontal overflow rather than
+  // fixing it — content past the edge is simply lost. Catch the cause instead.
+  const offenders = [];
+  for (const route of Object.keys(PAGES)) {
+    const html = (await req('GET', route)).text;
+    // `max-width` caps and is safe; only `width` and `min-width` force size.
+    for (const m of html.matchAll(/(?:^|[;"\s])(min-width|width):\s*(\d+)px/g)) {
+      const px = Number(m[2]);
+      // Drawers and marquee cells are inside their own clipping context.
+      if (px > 288 && !/cart-drawer|marquee/.test(html.slice(Math.max(0, m.index - 200), m.index))) {
+        offenders.push(`${route}: ${m[0]}`);
+      }
+    }
+  }
+  assert.strictEqual(offenders.length, 0,
+    'fixed widths wider than a small phone:\n       ' + [...new Set(offenders)].join('\n       '));
+});
+
+check('mobile gets a portrait hero and the viewport is set', async () => {
+  const home = (await req('GET', '/')).text;
+  assert.ok(/<meta name="viewport"[^>]*width=device-width/.test(home), 'viewport meta missing');
+  assert.ok(home.includes('<picture>'), 'hero is not art-directed');
+  const src = /<source media="\(max-width:700px\)" srcset="([^"]+)"/.exec(home);
+  assert.ok(src, 'no mobile hero source');
+  assert.strictEqual((await req('GET', src[1])).status, 200, 'mobile hero image missing');
+});
+
 check('path traversal is refused', async () => {
   const r = await req('GET', '/../server.js');
   assert.ok(r.status === 400 || r.status === 404, `got ${r.status}`);

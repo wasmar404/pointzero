@@ -14,7 +14,7 @@ module.exports = (c) => {
         <span style="font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#7A807E">${esc(d.date)}</span>
       </div>
       ${d.events.map((e) => `
-      <div style="display:grid;grid-template-columns:110px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,0.08)">
+      <div class="time-row" style="display:grid;grid-template-columns:110px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,0.08)">
         <span style="font-family:'Anton',sans-serif;font-size:20px;color:${esc(e.color)}">${esc(e.time)}</span>
         <div>
           <div style="font-size:16px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase">${esc(e.name)}</div>

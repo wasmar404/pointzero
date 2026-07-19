@@ -122,6 +122,13 @@ details[open] > summary .sign::after { content: '−'; }
 .nav-drop a:hover { background: rgba(43, 217, 203, 0.08); color: var(--teal); }
 
 /* ---- responsive: prototypes were desktop-1440, production is mobile-first ---- */
+
+/* Anchor jumps must clear the sticky header. */
+html { scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
+
+/* Long uppercase Anton headings must never push the page sideways. */
+h1, h2, h3 { overflow-wrap: break-word; }
+
 @media (max-width: 1100px) {
   .g6 { grid-template-columns: repeat(3, 1fr); }
   .g4 { grid-template-columns: repeat(2, 1fr); }
@@ -129,34 +136,60 @@ details[open] > summary .sign::after { content: '−'; }
   .split-r > * { position: static !important; }
   .sticky-col { position: static !important; }
 }
-@media (max-width: 900px) {
-  .g3 { grid-template-columns: repeat(2, 1fr); }
-  .wrap, .wrap-n, .wrap-m { padding-left: 20px; padding-right: 20px; }
-  .zone { grid-template-columns: 1fr !important; gap: 24px !important; }
-  .zone > * { order: 0 !important; }
-  section { padding-top: clamp(56px, 9vw, 112px) !important; padding-bottom: clamp(56px, 9vw, 112px) !important; }
-}
-@media (max-width: 680px) {
-  .g2, .g3, .g4, .g6 { grid-template-columns: 1fr; }
-  .g-keep2 { grid-template-columns: repeat(2, 1fr) !important; }
-  .stack-sm { grid-template-columns: 1fr !important; }
-  .row-sm { flex-direction: column; align-items: flex-start !important; }
-  .cta, .cta-outline { min-height: 44px; }
+
+/* The nav has 6 top-level items; below this it wraps to two lines and the
+   header grows taller than the content it sits above. Drawer instead. */
+@media (max-width: 960px) {
   .nav-links {
     display: none; position: absolute; top: 100%; left: 0; right: 0;
     flex-direction: column; align-items: stretch; gap: 0;
     background: #0C0E0E; border-bottom: 1px solid var(--hair); padding: 8px 12px 16px;
-    max-height: calc(100vh - 72px); overflow-y: auto;
+    max-height: calc(100dvh - 72px); overflow-y: auto;
   }
   .nav-links.open { display: flex; }
+  .nav-links > * , .nav-links a, .nav-links .nav-item { width: 100%; }
+  .nav-links a, .nav-links .nav-item { min-height: 44px; display: flex !important; align-items: center; }
   .nav-toggle {
     display: inline-flex; align-items: center; justify-content: center;
     width: 44px; height: 44px; background: none; border: 1px solid rgba(255, 255, 255, 0.15);
     color: var(--text); font-size: 18px; cursor: pointer;
   }
   .nav-drop { position: static; display: none; border: none; background: none; padding: 0 0 8px 12px; }
+  .nav-drop a { min-height: 44px; }
+}
+
+@media (max-width: 900px) {
+  .g3 { grid-template-columns: repeat(2, 1fr); }
+  .wrap, .wrap-n, .wrap-m { padding-left: 20px; padding-right: 20px; }
+  .zone { grid-template-columns: 1fr !important; gap: 24px !important; }
+  .zone > * { order: 0 !important; }
+  section { padding-top: clamp(56px, 9vw, 112px) !important; padding-bottom: clamp(56px, 9vw, 112px) !important; }
+  /* Numbered feature rows: number + text side by side, image below. */
+  .fmt-row { grid-template-columns: 72px 1fr !important; gap: 20px !important; }
+  .fmt-row > :last-child { grid-column: 1 / -1; }
+  .time-row { grid-template-columns: 76px 1fr !important; gap: 16px !important; }
+}
+
+@media (max-width: 680px) {
+  .g2, .g3, .g4, .g6 { grid-template-columns: 1fr; }
+  .g-keep2 { grid-template-columns: repeat(2, 1fr) !important; }
+  .stack-sm { grid-template-columns: 1fr !important; }
+  .row-sm { flex-direction: column; align-items: flex-start !important; }
+  .cta, .cta-outline { min-height: 44px; }
   .nav-hide-sm { display: none !important; }
   .gallery-grid { grid-template-columns: repeat(2, 1fr) !important; grid-auto-rows: 150px !important; }
   .cart-drawer { width: 100vw !important; }
   .detail-modal { grid-template-columns: 1fr !important; }
+  /* Full-bleed sections carry their own inline horizontal padding. */
+  section[style*="padding:160px 32px"] { padding-left: 20px !important; padding-right: 20px !important; }
+  /* Countdown: four cells must fit a 320px viewport. */
+  .countdown { width: 100%; }
+  .countdown > div { flex: 1 1 0; min-width: 0 !important; padding: 12px 6px !important; }
+  .countdown > div > div:first-child { font-size: 26px !important; }
+  .countdown > div > div:last-child { font-size: 9px !important; letter-spacing: 1px !important; }
+}
+
+@media (max-width: 420px) {
+  .fmt-row { grid-template-columns: 56px 1fr !important; }
+  .wrap, .wrap-n, .wrap-m { padding-left: 16px; padding-right: 16px; }
 }
