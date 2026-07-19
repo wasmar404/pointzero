@@ -1,0 +1,26 @@
+# For a VPS, or for running the production image locally:
+#   ADMIN_PASSWORD='pick-something-long' docker compose up -d
+#
+# The named volume is the whole site's state: content.json, uploads, entries,
+# orders and messages. Back it up (deploy/backup.sh) and content is safe.
+
+services:
+  pointzero:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    volumes:
+      - pointzero-data:/app/data
+    environment:
+      PORT: "3000"
+      NODE_ENV: production
+      SITE_URL: ${SITE_URL:-http://localhost:3000}
+      # Only used on first boot, while the volume is still empty.
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?set ADMIN_PASSWORD before starting}
+      # Set to 1 if your proxy terminates TLS but does not send
+      # X-Forwarded-Proto, so the session cookie is still marked Secure.
+      FORCE_SECURE_COOKIES: ${FORCE_SECURE_COOKIES:-0}
+
+volumes:
+  pointzero-data:

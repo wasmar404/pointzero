@@ -1,0 +1,29 @@
+[Unit]
+Description=POINTZERO website + CMS
+After=network.target
+
+[Service]
+Type=simple
+User=pointzero
+WorkingDirectory=/srv/pointzero
+ExecStart=/usr/bin/node server.js
+Restart=always
+RestartSec=3
+
+Environment=NODE_ENV=production
+Environment=PORT=3000
+Environment=SITE_URL=https://pointzero.run
+# Set once, on first boot, to choose the CMS password. After data/auth.json
+# exists this is ignored — change the password in CMS → Users instead.
+Environment=ADMIN_PASSWORD=change-me-before-first-boot
+
+# The app writes content.json, orders, registrations and uploads. Everything
+# else stays read-only.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/srv/pointzero/data /srv/pointzero/dist
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>POINTZERO CMS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+
+<div id="login">
+  <form id="login-form">
+    <div class="brand" style="border:none;padding:0 0 8px">
+      <span class="dot">.0</span><b>POINTZERO</b><span class="tag">CMS</span>
+    </div>
+    <h1>Organizer Login</h1>
+    <label style="font-size:12px;color:#9BA19E">Password
+      <input type="password" name="password" autocomplete="current-password" required style="margin-top:8px">
+    </label>
+    <button class="btn" type="submit">Sign in</button>
+    <p id="login-error" style="margin:0;font-size:13px;color:#E36A5C;min-height:18px"></p>
+    <a href="/" style="font-size:12px;color:#7A807E;letter-spacing:1px;text-transform:uppercase">← Back to site</a>
+  </form>
+</div>
+
+<div class="layout" id="app" hidden>
+  <aside>
+    <a class="brand" href="/">
+      <span class="dot">.0</span><b>POINTZERO</b><span class="tag">CMS</span>
+    </a>
+    <nav class="menu" id="menu"></nav>
+    <div class="user">
+      <span class="avatar" id="user-initials">RK</span>
+      <div style="min-width:0">
+        <div style="font-size:13px;font-weight:700" id="user-name">—</div>
+        <div style="font-size:11px;color:#7A807E" id="user-role">—</div>
+      </div>
+      <button class="remove" id="logout" style="margin-left:auto">Out</button>
+    </div>
+  </aside>
+
+  <main>
+    <div class="topbar">
+      <h1 id="page-title">Dashboard</h1>
+      <div style="display:flex;gap:10px;align-items:center">
+        <input id="search" placeholder="Search…" style="width:220px">
+        <a class="btn ghost" href="/" target="_blank" rel="noopener">View Site ↗</a>
+      </div>
+    </div>
+    <div id="view"></div>
+  </main>
+</div>
+
+<script src="/admin/admin.js"></script>
+</body>
+</html>

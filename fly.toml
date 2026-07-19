@@ -1,0 +1,47 @@
+# Fly.io. Deploy with:
+#   flyctl launch --no-deploy --copy-config    (creates the app)
+#   flyctl volumes create pointzero_data --size 1
+#   flyctl secrets set ADMIN_PASSWORD='pick-something-long'
+#   flyctl deploy
+#
+# The volume is what makes the CMS persistent — without it every deploy resets
+# content to the seed shipped in the image.
+
+app = "pointzero"
+primary_region = "cdg"   # Paris: closest Fly region to Beirut
+
+[build]
+
+[env]
+  PORT = "3000"
+  SITE_URL = "https://pointzero.run"
+  NODE_ENV = "production"
+
+[[mounts]]
+  source = "pointzero_data"
+  destination = "/app/data"
+
+[http_service]
+  internal_port = 3000
+  force_https = true
+  auto_stop_machines = "suspend"
+  auto_start_machines = true
+  # Keep one machine up: cold starts on a marketing site are a bad first
+  # impression, and suspend/resume is fast enough that this stays cheap.
+  min_machines_running = 1
+
+  [http_service.concurrency]
+    type = "requests"
+    soft_limit = 200
+    hard_limit = 250
+
+[[http_service.checks]]
+  interval = "30s"
+  timeout = "5s"
+  grace_period = "10s"
+  method = "GET"
+  path = "/robots.txt"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"

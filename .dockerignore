@@ -1,0 +1,16 @@
+dist
+node_modules
+.git
+.env
+*.log
+deploy/*.bak
+
+# Never bake local credentials or local submissions into the image. Only
+# content.json and uploads/ are seed content; everything else in data/ is
+# runtime state that belongs to the deployed instance's volume.
+data/auth.json
+data/orders.json
+data/registrations.json
+data/messages.json
+data/subscribers.json
+data/*.tmp

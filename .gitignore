@@ -1,0 +1,18 @@
+# Generated on every build and on every CMS save — never committed.
+dist/
+
+# Runtime state belonging to a deployed instance, not to the repo.
+# data/content.json and data/uploads/ ARE committed: they are the seed content
+# the container starts from.
+data/auth.json
+data/orders.json
+data/registrations.json
+data/messages.json
+data/subscribers.json
+data/*.tmp
+
+node_modules/
+.env
+.env.*
+*.log
+.DS_Store

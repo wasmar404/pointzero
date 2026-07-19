@@ -1,0 +1,21 @@
+# Caddy gets a TLS certificate automatically and renews it. Point the domain's
+# A record at this server first, then: caddy run --config Caddyfile
+#
+# X-Forwarded-Proto is what tells the app to mark the session cookie Secure.
+
+pointzero.run, www.pointzero.run {
+	encode zstd gzip
+
+	# Long cache for fingerprint-free assets is unsafe (they change on rebuild),
+	# so photos get a week and HTML revalidates every time. The app sends its
+	# own Cache-Control; this only adds compression and security headers.
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		X-Frame-Options "SAMEORIGIN"
+		-Server
+	}
+
+	reverse_proxy 127.0.0.1:3000
+}

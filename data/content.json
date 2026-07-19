@@ -1,0 +1,476 @@
+{
+  "event": {
+    "name": "POINTZERO",
+    "byline": "by Beirut Marathon",
+    "raceStart": "2026-10-04T00:00:00+03:00",
+    "dateLabel": "4 Oct 2026",
+    "dateLong": "Sunday, 4 October 2026",
+    "venue": "Mar Mikhael Train Station",
+    "city": "Beirut",
+    "organizer": "Beirut Marathon Association",
+    "eyebrow": "Beirut · 4 Oct 2026 · Mar Mikhael Train Station",
+    "registrationStatus": "Registration Opening Soon",
+    "footerByline": "4 October 2026 · Mar Mikhael Train Station, Beirut · Teams of two",
+    "copyright": "© 2026 POINTZERO — Beirut Marathon Association. All rights reserved.",
+    "intro": "Lebanon's premier competitive fitness race, combining running and functional fitness challenges into one exciting competition. Organized by the Beirut Marathon Association.",
+    "socials": ["IG", "FB", "X", "YT"]
+  },
+
+  "home": {
+    "heroImage": {
+      "src": "/uploads/hero-sled.webp",
+      "alt": "Two athletes driving a loaded sled at a POINTZERO training session",
+      "position": "center 42%"
+    },
+    "h1a": "Every Athlete",
+    "h1b": "Starts ",
+    "h1teal": "Somewhere.",
+    "sub": "Every challenge begins at POINTZERO. Lebanon's premier competitive fitness race, combining running and functional fitness challenges into one exciting competition.",
+    "marquee": ["Run", "Lift", "Carry", "Push", "Pull", "Squat", "Sprint", "Finish"],
+    "aboutEyebrow": "What is Pointzero",
+    "aboutBody": "POINTZERO is designed for athletes of all backgrounds and fitness levels. It tests speed, strength, endurance, power, coordination and determination in a race environment unlike anything else in the country. Whether you're racing to win or simply challenging yourself to cross the finish line, every athlete begins from the same place.",
+    "aboutImage": {
+      "src": "/uploads/about-sled-portrait.webp",
+      "alt": "A doubles team working the sled together"
+    },
+    "formula": [
+      { "t": "Running", "s": "Every athlete" },
+      { "t": "Functional", "s": "Judged stations" },
+      { "t": "Competition", "s": "Teams of two" }
+    ],
+    "highlights": [
+      { "label": "Date", "value": "Sun 4 Oct 2026", "sub": "The inaugural edition" },
+      { "label": "Venue", "value": "Mar Mikhael Train Station", "sub": "One of Beirut's most unique landmarks" },
+      { "label": "Organizer", "value": "Beirut Marathon Association", "sub": "Lebanon's leading race organizer" },
+      { "label": "Format", "value": "Running + Functional", "sub": "Full race format revealed soon" },
+      { "label": "Categories", "value": "3 Divisions", "sub": "Men's, Women's & Mixed Doubles" },
+      { "label": "Registration", "value": "Opening Soon", "sub": "Entries via the BMA website" }
+    ],
+    "categories": [
+      {
+        "num": "01", "name": "Men's Doubles", "desc": "Two men, one team, one finish time.",
+        "img": { "src": "/uploads/cat-mens.webp", "alt": "Men's doubles team on the sled" }
+      },
+      {
+        "num": "02", "name": "Women's Doubles", "desc": "Two women taking on the full course together.",
+        "img": { "src": "/uploads/cat-womens.webp", "alt": "Women's doubles team at the wall-ball station" }
+      },
+      {
+        "num": "03", "name": "Mixed Doubles", "desc": "One man, one woman. Strategy is everything.",
+        "img": { "src": "/uploads/cat-mixed.webp", "alt": "A mixed pair working through a station" }
+      }
+    ],
+    "pillars": [
+      { "icon": "01", "name": "Speed", "desc": "The running segments reward a fast, efficient stride." },
+      { "icon": "02", "name": "Strength", "desc": "Loaded movements under fatigue." },
+      { "icon": "03", "name": "Endurance", "desc": "Sustained output over the full course." },
+      { "icon": "04", "name": "Power", "desc": "Explosive movements when your legs say no." },
+      { "icon": "05", "name": "Coordination", "desc": "Clean movement at race pace." },
+      { "icon": "06", "name": "Determination", "desc": "The last stretch is decided in your head." }
+    ],
+    "disciplinesEyebrow": "The Format",
+    "disciplinesTitle": "The Race Format",
+    "disciplinesLead": "Participants will complete a race combining four disciplines. The course rewards complete athletic performance rather than specialization in a single discipline.",
+    "disciplines": [
+      {
+        "num": "01", "numColor": "#2BD9CB", "name": "Running",
+        "desc": "Running segments through the course.",
+        "img": { "src": "/uploads/fmt-run-1.webp", "alt": "Athlete at full speed between stations" }
+      },
+      {
+        "num": "02", "numColor": "#006764", "name": "Strength",
+        "desc": "Loaded movements that test raw power.",
+        "img": { "src": "/uploads/fmt-station-2.webp", "alt": "Sled push under fatigue" }
+      },
+      {
+        "num": "03", "numColor": "#2BD9CB", "name": "Functional Fitness",
+        "desc": "Judged functional stations across the course.",
+        "img": { "src": "/uploads/fmt-station-1.webp", "alt": "Wall-ball repetitions at the rig" }
+      },
+      {
+        "num": "04", "numColor": "#EDEFEE", "name": "Endurance Challenges",
+        "desc": "Sustained efforts that decide the finish.",
+        "img": { "src": "/uploads/fmt-finish.webp", "alt": "Wall balls into the finish" }
+      }
+    ],
+    "disciplinesNote": "The full race format, workout stations, and course details will be revealed soon.",
+    "villageLead": "POINTZERO is more than a race. Whether you're competing or cheering from the sidelines, there's something for everyone.",
+    "village": [
+      { "name": "Partner Activations", "desc": "Meet the brands behind the race.", "img": "[ photo — brand activations ]" },
+      { "name": "Food & Beverage", "desc": "A range of vendors across the village.", "img": "[ photo — food & beverage vendors ]" },
+      { "name": "Fitness Brands", "desc": "Gear, kit and the local fitness scene.", "img": "[ photo — fitness brand stands ]" },
+      { "name": "Recovery Zone", "desc": "Recover after you cross the line.", "img": "[ photo — recovery zone ]" },
+      { "name": "Live DJ & MC", "desc": "A soundtrack that never drops the pace.", "img": "[ photo — DJ and MC stage ]" },
+      { "name": "Spectator Viewing Areas", "desc": "Sightlines over the busiest sections.", "img": "[ photo — spectators watching ]" }
+    ],
+    "communityLead": "In the lead-up to race day, POINTZERO will host community workouts, partner gym activations, training sessions and athlete engagement events across Lebanon.",
+    "community": [
+      {
+        "name": "Community Workouts", "desc": "Open sessions across Lebanon.",
+        "img": { "src": "/uploads/com-workouts.webp", "alt": "Open community workout" }
+      },
+      {
+        "name": "Partner Gym Activations", "desc": "Sessions hosted by partner gyms.",
+        "img": { "src": "/uploads/com-gyms.webp", "alt": "Partner gym session on the rower" }
+      },
+      {
+        "name": "Training Sessions", "desc": "Prepare for the inaugural edition.",
+        "img": { "src": "/uploads/com-training.webp", "alt": "Athletes at a POINTZERO training session" }
+      },
+      {
+        "name": "Athlete Engagement", "desc": "Events for the POINTZERO community.",
+        "img": { "src": "/uploads/com-stories.webp", "alt": "An athlete mid-effort" }
+      }
+    ],
+    "ctaLead": "Every athlete has a starting point. Every personal best begins somewhere. Every finish line starts at POINTZERO. This October, be among the first to experience Lebanon's newest competitive fitness event."
+  },
+
+  "about": {
+    "eyebrow": "The Race / About",
+    "h1a": "Every Athlete",
+    "h1b": "Starts ",
+    "h1teal": "Somewhere.",
+    "lead": "Every challenge begins at POINTZERO — Lebanon's premier competitive fitness race, combining running and functional fitness challenges into one exciting competition.",
+    "image": {
+      "src": "/uploads/about-wallballs.webp",
+      "alt": "Athletes working the wall-ball station side by side"
+    },
+    "blocks": [
+      {
+        "title": "A New Kind of Race for Lebanon",
+        "body": "POINTZERO is designed for athletes of all backgrounds and fitness levels. It tests speed, strength, endurance, power, coordination and determination in a race environment unlike anything else in the country."
+      },
+      {
+        "title": "The Mar Mikhael Train Station",
+        "body": "Hosted at the iconic Mar Mikhael Train Station, the inaugural edition will transform one of Beirut's most unique landmarks into a high-energy arena where competition, community and entertainment come together."
+      },
+      {
+        "title": "For Every Athlete",
+        "body": "Whether you're racing to win or simply challenging yourself to cross the finish line, every athlete begins from the same place, POINTZERO."
+      }
+    ],
+    "concept": [
+      { "num": "01", "title": "Run", "body": "Running segments that reward a real engine." },
+      { "num": "02", "title": "Work", "body": "Strength and functional fitness stations, judged to a standard." },
+      { "num": "03", "title": "Compete", "body": "Teams of two racing across three divisions and two levels." }
+    ],
+    "organizerTitle": "Organized by the Beirut Marathon Association",
+    "organizerBody": "POINTZERO is organized by the Beirut Marathon Association, bringing its experience of putting Lebanon on the start line to a new competitive fitness event. The inaugural edition takes place on Sunday, 4 October 2026 at the Mar Mikhael Train Station.",
+    "organizerImage": {
+      "src": "/uploads/about-organizers.webp",
+      "alt": "A full class training together at a partner gym"
+    }
+  },
+
+  "raceInfo": {
+    "lead": "Everything confirmed so far about the inaugural edition — with the full format, stations and course details to follow.",
+    "facts": [
+      { "label": "Date", "value": "Sunday, 4 Oct 2026", "sub": "The inaugural edition" },
+      { "label": "Venue", "value": "Mar Mikhael Train Station", "sub": "Beirut" },
+      { "label": "Organizer", "value": "Beirut Marathon Assoc.", "sub": "" },
+      { "label": "Format", "value": "Running + Functional", "sub": "Full format revealed soon" },
+      { "label": "Divisions", "value": "Men's / Women's / Mixed", "sub": "Doubles" },
+      { "label": "Levels", "value": "Mass Participation + Elite", "sub": "" },
+      { "label": "Age", "value": "18+", "sub": "Categories announced soon" },
+      { "label": "Registration", "value": "Opening Soon", "sub": "Entries via the BMA website" }
+    ],
+    "formatTitle": "The Race Format",
+    "formatLead": "Participants will complete a race combining running, strength, functional fitness and endurance challenges. The course has been designed to test every aspect of athletic performance, including speed, strength, endurance, power, coordination, and resilience, rewarding complete athletic performance rather than specialization in a single discipline.",
+    "disciplines": ["Running", "Strength", "Functional Fitness", "Endurance Challenges"],
+    "soon": [
+      { "title": "Workout Stations", "body": "The full race format and workout stations will be revealed soon." },
+      { "title": "Course Information", "body": "Information regarding the racecourse, race distances and competition flow will be released soon." },
+      { "title": "Rules & Regulations", "body": "The official POINTZERO Competition Rules & Regulations will be published soon." }
+    ],
+    "awardsTitle": "Medals & Awards",
+    "awardsLead": "Every athlete who successfully completes POINTZERO will receive an official POINTZERO Finisher Medal, commemorating their achievement in the inaugural edition of the event.",
+    "awards": ["Cash prizes", "Overall podium awards", "Age-group awards", "Official electronic race results"],
+    "awardsNote": "Full prize categories, award ceremony details and cash prize information will be announced soon.",
+    "kitImage": "[ photo — the POINTZERO finisher medal ]",
+    "ctaTitle": "Registration opening soon",
+    "ctaBody": "Entries will be available online through the Beirut Marathon Association website. Be among the first to know when registration opens."
+  },
+
+  "categories": {
+    "lead": "Every team is two athletes. Choose who you race with — then choose how hard you want it.",
+    "divisions": [
+      {
+        "num": "01", "name": "Men's Doubles",
+        "img": { "src": "/uploads/cat-mens.webp", "alt": "Men's doubles team on the sled" },
+        "desc": "Two men racing the full course as one team.",
+        "tags": ["Mass Participation", "Elite"]
+      },
+      {
+        "num": "02", "name": "Women's Doubles",
+        "img": { "src": "/uploads/cat-womens.webp", "alt": "Women's doubles team at the wall-ball station" },
+        "desc": "Two women racing the full course as one team.",
+        "tags": ["Mass Participation", "Elite"]
+      },
+      {
+        "num": "03", "name": "Mixed Doubles",
+        "img": { "src": "/uploads/cat-mixed.webp", "alt": "A mixed pair working through a station" },
+        "desc": "One man, one woman — the most tactical division.",
+        "tags": ["Mass Participation", "Elite"]
+      }
+    ],
+    "levelsLead": "The same course. Two very different races.",
+    "openTitle": "Mass Participation",
+    "openHeading": "Finish Strong",
+    "openBody": "Open to athletes of all backgrounds and fitness levels — for everyone challenging themselves to cross the finish line.",
+    "eliteTitle": "Elite",
+    "eliteHeading": "Race to Win",
+    "eliteBody": "For athletes racing for the podium, competing for cash prizes and overall podium awards.",
+    "levelsNote": "Full details for each competition level will be announced soon.",
+    "ageTitle": "Age Categories",
+    "ageBody": "This event is 18+. Age categories and eligibility requirements will be announced soon."
+  },
+
+  "course": {
+    "lead": "The inaugural POINTZERO course will run through the grounds of the Mar Mikhael Train Station — one of Beirut's most unique landmarks.",
+    "map": "[ course map — published closer to race day ]",
+    "mapNote": "An official course map showing the running route, workout stations, start/finish area and athlete flow will be published closer to race day.",
+    "soon": [
+      { "title": "The Racecourse", "body": "Additional information regarding the racecourse will be released soon." },
+      { "title": "Workout Stations", "body": "The workout stations and their standards will be revealed soon." },
+      { "title": "Distances & Flow", "body": "Race distances and competition flow will be released soon." }
+    ]
+  },
+
+  "schedule": {
+    "lead": "The inaugural edition takes place on Sunday, 4 October 2026 at the Mar Mikhael Train Station. Race weekend timings will be published closer to race day.",
+    "bannerTitle": "Race weekend details are coming.",
+    "bannerBody": "Registered athletes will be the first to receive schedule, bib pick-up and access information.",
+    "soon": [
+      { "title": "Race Day Schedule", "body": "Heat times, start waves, the awards ceremony and the full race day schedule will be published closer to race day." },
+      { "title": "Bib Pick-up", "body": "Information regarding bib collection, collection dates, locations, opening hours and required documentation will be released soon." },
+      { "title": "Arrival, Parking & Transportation", "body": "Detailed information regarding event access, parking locations, drop-off points, spectator entrances and transportation options will be published closer to race day." }
+    ],
+    "days": []
+  },
+
+  "rules": {
+    "lead": "The official POINTZERO Competition Rules & Regulations will be published soon.",
+    "intro": "The published rulebook will cover:",
+    "covers": ["Eligibility requirements", "Race rules", "Penalties", "Safety procedures", "Competition guidelines"],
+    "known": [
+      { "title": "Age", "body": "This event is 18+. Age categories and eligibility requirements will be announced soon." },
+      { "title": "Teams", "body": "POINTZERO is raced in teams of two, across Men's, Women's and Mixed Doubles divisions." },
+      { "title": "Levels", "body": "Athletes compete at either Mass Participation or Elite level." }
+    ],
+    "footnote": "This page will be updated when the official Competition Rules & Regulations are published. Until then, the information above is the confirmed detail for the inaugural edition."
+  },
+
+  "training": {
+    "lead": "In the lead-up to race day, POINTZERO will host a series of community workouts, partner gym activations, training sessions and athlete engagement events across Lebanon.",
+    "note": "The full activation schedule will be announced soon.",
+    "programs": [
+      {
+        "tag": "Across Lebanon", "name": "Community Workouts",
+        "desc": "Open sessions bringing the POINTZERO community together ahead of race day.",
+        "img": { "src": "/uploads/train-community.webp", "alt": "Community workout in progress" }
+      },
+      {
+        "tag": "With Our Gyms", "name": "Partner Gym Activations",
+        "desc": "Sessions and activations hosted with our official gym partners.",
+        "img": { "src": "/uploads/train-plan.webp", "alt": "Structured interval work on the erg" }
+      },
+      {
+        "tag": "Race Preparation", "name": "Training Sessions",
+        "desc": "Sessions built to prepare athletes for the demands of the course.",
+        "img": { "src": "/uploads/train-simulation.webp", "alt": "Full course simulation day" }
+      },
+      {
+        "tag": "Community", "name": "Athlete Engagement Events",
+        "desc": "Meet the athletes and the community racing the inaugural edition.",
+        "img": { "src": "/uploads/train-coaches.webp", "alt": "Coach-led session at a partner gym" }
+      }
+    ],
+    "gymsTitle": "Official Gym Partners",
+    "gymsBody": "Our Official Gym Partners play a key role in bringing the POINTZERO competition to life, supporting athlete preparation, race operations, and the growth of Lebanon's fitness community.",
+    "gymsNote": "Our Official Gym Partners will be announced soon.",
+    "communityGymsTitle": "Official Community Gyms",
+    "communityGymsBody": "POINTZERO is proud to collaborate with a growing network of Community Gyms across Lebanon, helping inspire and encourage athletes of all levels to take on the challenge and be part of the inaugural edition.",
+    "communityGymsNote": "Our Official Community Gyms will be announced soon."
+  },
+
+  "gyms": [],
+
+  "village": {
+    "lead": "POINTZERO is more than a race. Whether you're competing or cheering from the sidelines, there's something for everyone.",
+    "hero": "[ wide photo — the POINTZERO village at Mar Mikhael Train Station ]",
+    "bannerTitle": "More than a race.",
+    "zones": [
+      { "name": "Partner Activations", "desc": "Meet the brands behind the race and take part in their challenges across the village.", "img": "[ photo — brand activation booths ]" },
+      { "name": "Food & Beverage", "desc": "A variety of food and beverage vendors will be available throughout the POINTZERO Village, offering participants and spectators a wide selection of refreshments and dining options. The full vendor lineup will be announced soon.", "img": "[ photo — food & beverage vendors ]" },
+      { "name": "Fitness Brands", "desc": "The brands and gyms driving Lebanon's fitness community, together in one place.", "img": "[ photo — fitness brand stands ]" },
+      { "name": "Recovery Zone", "desc": "A dedicated space to recover after crossing the finish line.", "img": "[ photo — recovery zone ]" },
+      { "name": "Entertainment, Live DJ & MC", "desc": "A live DJ and MC scoring the racing all day, with entertainment between the action.", "img": "[ photo — DJ and MC on stage ]" },
+      { "name": "Spectator Viewing Areas", "desc": "Dedicated viewing areas so supporters can follow their athletes through the course.", "img": "[ photo — spectators watching the race ]" }
+    ]
+  },
+
+  "sponsors": {
+    "lead": "POINTZERO is made possible through the support of our sponsors and partners.",
+    "groups": [
+      {
+        "name": "Official Gym Partners",
+        "body": "Our Official Gym Partners play a key role in bringing the POINTZERO competition to life, supporting athlete preparation, race operations, and the growth of Lebanon's fitness community.",
+        "note": "Our Official Gym Partners will be announced soon.",
+        "logos": []
+      },
+      {
+        "name": "Official Community Gyms",
+        "body": "POINTZERO is proud to collaborate with a growing network of Community Gyms across Lebanon, helping inspire and encourage athletes of all levels to take on the challenge and be part of the inaugural edition.",
+        "note": "Our Official Community Gyms will be announced soon.",
+        "logos": []
+      },
+      {
+        "name": "Official Sponsors",
+        "body": "POINTZERO is made possible through the support of our Official Sponsors, whose commitment helps deliver an exceptional race experience for athletes, spectators, and the wider community.",
+        "note": "Our Official Sponsors will be announced soon.",
+        "logos": []
+      },
+      {
+        "name": "Official Partners",
+        "body": "Our Official Partners provide the expertise, services, and support that help make POINTZERO possible, contributing to every aspect of the event experience.",
+        "note": "Our Official Partners will be announced soon.",
+        "logos": []
+      }
+    ],
+    "pitchTitle": "Put your brand on the course.",
+    "pitchBody": "POINTZERO brings together Lebanon's fitness community at one of Beirut's most iconic landmarks. Partnership opportunities for the inaugural edition are open — get in touch to receive the partnership deck.",
+    "stats": []
+  },
+
+  "news": {
+    "emptyTitle": "Announcements are coming",
+    "emptyBody": "Race format, workout stations, course details, registration opening, partner announcements and the full activation schedule will all be published here first.",
+    "featured": null,
+    "posts": []
+  },
+
+  "gallery": {
+    "note": "Stills from the POINTZERO teaser. Official race photography will be published after the inaugural edition.",
+    "photos": [
+      { "tag": "Strength", "img": { "src": "/uploads/g-start.webp", "alt": "Athletes working the wall at a POINTZERO session" }, "w": 2, "h": 2 },
+      { "tag": "Strength", "img": { "src": "/uploads/g-sled.webp", "alt": "Sled push, head down" }, "w": 1, "h": 1 },
+      { "tag": "Training", "img": { "src": "/uploads/g-rig.webp", "alt": "Working the rig" }, "w": 1, "h": 1 },
+      { "tag": "Training", "img": { "src": "/uploads/g-ski.webp", "alt": "Erg intervals" }, "w": 1, "h": 2 },
+      { "tag": "Community", "img": { "src": "/uploads/g-invert.webp", "alt": "Athlete inverted at the rig" }, "w": 1, "h": 1 },
+      { "tag": "Community", "img": { "src": "/uploads/g-rowers.webp", "alt": "A full row of athletes working" }, "w": 2, "h": 1 },
+      { "tag": "Strength", "img": { "src": "/uploads/g-wallball.webp", "alt": "Wall balls against the wall" }, "w": 1, "h": 1 },
+      { "tag": "Training", "img": { "src": "/uploads/g-row.webp", "alt": "Rowing intervals" }, "w": 1, "h": 1 },
+      { "tag": "Training", "img": { "src": "/uploads/g-stepup.webp", "alt": "Step-ups under load" }, "w": 1, "h": 1 },
+      { "tag": "Community", "img": { "src": "/uploads/g-date.webp", "alt": "POINTZERO — 04.10.26" }, "w": 2, "h": 1 },
+      { "tag": "Community", "img": { "src": "/uploads/g-motion.webp", "alt": "Athlete at speed" }, "w": 1, "h": 1 },
+      { "tag": "Strength", "img": { "src": "/uploads/g-logo.webp", "alt": "The POINTZERO mark on the wall" }, "w": 1, "h": 1 }
+    ]
+  },
+
+  "contact": {
+    "lead": "Questions about the inaugural edition, partnership or press? Send us a message.",
+    "channels": [
+      { "label": "Athletes", "value": "Announced soon", "sub": "Registration, teams and results" },
+      { "label": "Partners", "value": "Announced soon", "sub": "Sponsorship & activations" },
+      { "label": "Press", "value": "Announced soon", "sub": "Accreditation & assets" },
+      { "label": "Organizer", "value": "Beirut Marathon Association", "sub": "Contact details published soon" }
+    ],
+    "topics": ["General inquiry", "Registration", "Sponsorship & partnerships", "Gym partnership", "Press & media", "Volunteering"]
+  },
+
+  "faq": {
+    "tabs": [
+      {
+        "name": "The Event",
+        "items": [
+          { "q": "What is POINTZERO?", "a": "POINTZERO is Lebanon's premier competitive fitness race, combining running and functional fitness challenges into one exciting competition. It tests speed, strength, endurance, power, coordination and determination in a race environment unlike anything else in the country." },
+          { "q": "When and where does it take place?", "a": "The inaugural edition takes place on Sunday, 4 October 2026 at the Mar Mikhael Train Station in Beirut — one of the city's most unique landmarks." },
+          { "q": "Who organizes POINTZERO?", "a": "POINTZERO is organized by the Beirut Marathon Association." },
+          { "q": "Do I need to be an experienced athlete?", "a": "No. POINTZERO is designed for athletes of all backgrounds and fitness levels. Whether you're racing to win or simply challenging yourself to cross the finish line, every athlete begins from the same place." }
+        ]
+      },
+      {
+        "name": "Registration",
+        "items": [
+          { "q": "When does registration open?", "a": "Registration is opening soon. Entries will be available online through the Beirut Marathon Association website." },
+          { "q": "How much does it cost?", "a": "Entry pricing will be announced when registration opens." },
+          { "q": "Is there an age limit?", "a": "Yes — this event is 18+. Age categories and eligibility requirements will be announced soon." },
+          { "q": "How do I find out when entries go live?", "a": "Join the mailing list at the bottom of any page, or use the notify form on the registration page, and you'll be among the first to know." }
+        ]
+      },
+      {
+        "name": "Format",
+        "items": [
+          { "q": "What does the race involve?", "a": "Participants will complete a race combining running, strength, functional fitness and endurance challenges. The course rewards complete athletic performance rather than specialization in a single discipline." },
+          { "q": "What are the divisions and levels?", "a": "There are three divisions — Men's Doubles, Women's Doubles and Mixed Doubles — and two competition levels: Mass Participation and Elite." },
+          { "q": "What are the workout stations?", "a": "The full race format, workout stations, race distances and competition flow will be revealed soon." },
+          { "q": "Where can I see the course?", "a": "An official course map showing the running route, workout stations, start/finish area and athlete flow will be published closer to race day." }
+        ]
+      },
+      {
+        "name": "Race Day",
+        "items": [
+          { "q": "What do finishers receive?", "a": "Every athlete who successfully completes POINTZERO will receive an official POINTZERO Finisher Medal. Athletes also compete for cash prizes, overall podium awards, age-group awards and official electronic race results." },
+          { "q": "When and where do I collect my bib?", "a": "Information regarding bib collection, collection dates, locations, opening hours and required documentation will be released soon." },
+          { "q": "How do I get to the venue?", "a": "Detailed information regarding event access, parking locations, drop-off points, spectator entrances and transportation options will be published closer to race day." },
+          { "q": "Can spectators come?", "a": "Yes. The POINTZERO Village features partner activations, food and beverage, fitness brands, a recovery zone, entertainment, a live DJ and MC, and dedicated spectator viewing areas." }
+        ]
+      }
+    ]
+  },
+
+  "registration": {
+    "open": false,
+    "announcement": { "visible": true, "text": "Registration opening soon — join the list to be the first to know" },
+    "waitlistEnabled": false,
+    "deadlineLabel": "Announced soon",
+    "comingSoonTitle": "Registration Opening Soon",
+    "comingSoonBody": "Entries will be available online through the Beirut Marathon Association website. Secure your place and become part of the inaugural edition of Lebanon's newest competitive fitness event.",
+    "notifyNote": "We'll email you the moment entries go live. Nothing else.",
+    "levels": [
+      {
+        "key": "open", "tag": "Mass Participation", "tagColor": "#EDEFEE", "name": "Mass Participation",
+        "early": 0, "standard": 0, "sold": 0,
+        "desc": "Open to athletes of all backgrounds and fitness levels — for everyone challenging themselves to cross the finish line."
+      },
+      {
+        "key": "elite", "tag": "Competitive", "tagColor": "#2BD9CB", "name": "Elite",
+        "early": 0, "standard": 0, "sold": 0,
+        "desc": "For athletes racing for the podium, competing for cash prizes and overall podium awards."
+      }
+    ],
+    "divisions": [
+      { "key": "men", "name": "Men's Doubles", "cap": 0, "sold": 0 },
+      { "key": "women", "name": "Women's Doubles", "cap": 0, "sold": 0 },
+      { "key": "mixed", "name": "Mixed Doubles", "cap": 0, "sold": 0 }
+    ],
+    "deadlines": [
+      { "name": "Registration opens", "date": "Announced soon" },
+      { "name": "Race day", "date": "04 Oct 2026" }
+    ],
+    "included": [
+      "Official POINTZERO Finisher Medal",
+      "Official electronic race results",
+      "Access to the POINTZERO Village",
+      "Recovery zone"
+    ],
+    "includedNote": "The full entry package will be confirmed when registration opens.",
+    "kit": [
+      { "name": "Finisher Medal", "img": "[ kit — finisher medal ]" },
+      { "name": "Race Bib", "img": "[ kit — race bib ]" },
+      { "name": "Race Kit", "img": "[ kit — athlete kit ]" }
+    ],
+    "refundPolicy": "Entry terms, transfer and refund conditions will be published when registration opens, alongside the official Competition Rules & Regulations in",
+    "waiver": "The official athlete waiver will be published when registration opens."
+  },
+
+  "merch": {
+    "lead": "The official POINTZERO collection is on the way.",
+    "emptyTitle": "Collection Announced Soon",
+    "emptyBody": "The official POINTZERO merchandise collection will be available here. Join the mailing list to hear when it drops.",
+    "heroImage": { "src": "/uploads/merch-hero.webp", "alt": "Athlete in POINTZERO kit mid-session" },
+    "categories": ["All"]
+  },
+
+  "products": []
+}
